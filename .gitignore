@@ -79,3 +79,4 @@ core
 # 
 doltcompile
 doltlibtool
+build-aarch64/
